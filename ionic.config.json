@@ -1,0 +1,7 @@
+{
+  "name": "feedback-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react"
+}

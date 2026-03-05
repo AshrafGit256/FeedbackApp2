@@ -1,0 +1,75 @@
+:root {
+  /* Brand Colors */
+  --ion-color-primary: #10b981;
+  --ion-color-primary-rgb: 16, 185, 129;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #0ea271;
+  --ion-color-primary-tint: #28c08b;
+
+  --ion-color-secondary: #1f2937;
+  --ion-color-secondary-rgb: 31, 41, 55;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #1b2430;
+  --ion-color-secondary-tint: #353f4d;
+
+  --ion-color-tertiary: #f59e0b;
+  --ion-color-tertiary-rgb: 245, 158, 11;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-shade: #d88b0a;
+  --ion-color-tertiary-tint: #f6a823;
+
+  --ion-color-success: #10b981;
+  --ion-color-success-rgb: 16, 185, 129;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-shade: #0ea271;
+  --ion-color-success-tint: #28c08b;
+
+  --ion-color-warning: #f59e0b;
+  --ion-color-warning-rgb: 245, 158, 11;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-shade: #d88b0a;
+  --ion-color-warning-tint: #f6a823;
+
+  --ion-color-danger: #ef4444;
+  --ion-color-danger-rgb: 239, 68, 68;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-shade: #d23c3c;
+  --ion-color-danger-tint: #f15757;
+
+  --ion-color-dark: #1f2937;
+  --ion-color-medium: #6b7280;
+  --ion-color-light: #f9fafb;
+
+  --ion-background-color: #f9fafb;
+  --ion-text-color: #111827;
+  --ion-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Custom app vars */
+  --app-card-radius: 20px;
+  --app-button-radius: 14px;
+  --star-color: #f59e0b;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ion-background-color: #111827;
+    --ion-background-color-rgb: 17, 24, 39;
+    --ion-text-color: #f9fafb;
+    --ion-color-step-50: #1a2332;
+    --ion-color-step-100: #1e2a3a;
+    --ion-color-step-150: #233042;
+    --ion-color-step-200: #283749;
+    --ion-color-step-250: #2c3d51;
+    --ion-color-step-300: #314459;
+    --ion-color-step-350: #364a61;
+    --ion-color-step-400: #3b5169;
+    --ion-color-step-450: #3f5771;
+    --ion-color-step-500: #445e79;
+    --ion-toolbar-background: #1f2937;
+    --ion-item-background: #1f2937;
+    --ion-card-background: #1f2937;
+  }
+}
